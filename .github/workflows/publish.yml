@@ -2,7 +2,10 @@
 name: Publish live board
 on:
   push:
-    branches: [data, main]
+    branches: [main]
+  workflow_run:
+    workflows: ["Scores arrived"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: read
