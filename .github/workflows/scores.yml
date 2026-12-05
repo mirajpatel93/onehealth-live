@@ -1,0 +1,10 @@
+# The laptop just sent new scores: tell the main branch to republish the public page.
+name: Scores arrived
+on:
+  push:
+    branches: [data]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "New scores arrived"
